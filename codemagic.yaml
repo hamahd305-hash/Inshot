@@ -7,7 +7,7 @@ workflows:
       xcode: latest
     scripts:
       - name: Unzip the project
-        script: unzip -o "SRTVideoEditor-iOS .zip"
+        script: unzip -o SRTVideoEditor-iOS.zip
       - name: Install XcodeGen
         script: brew install xcodegen
       - name: Generate Xcode project
